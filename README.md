@@ -21,4 +21,4 @@ Run `python -B tools/build_model_book.py` from the repository root to assemble t
 
 The companion site is served from `docs/`. To preview it locally, run `python -m http.server 8000 --directory docs` and open [localhost:8000](http://localhost:8000). The site needs no dependencies or API keys. Run `node --test tests/model.test.mjs` to check the calculator.
 
-[Jan-Hendrik Weinert](https://janweinert.com/#books) · [The Theory of Insurance](https://theory-of-insurance.janweinert.com/)
+[Jan-Hendrik Weinert](https://janweinert.com/#buecher) · [The Theory of Insurance](https://theory-of-insurance.janweinert.com/)
