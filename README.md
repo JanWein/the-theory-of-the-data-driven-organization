@@ -8,7 +8,7 @@ This English-language textbook develops a common economic model of information, 
 
 ## Read and explore
 
-- [Companion site and interactive model](https://janwein.github.io/the-theory-of-the-data-driven-organization/)
+- [Companion site and interactive model](https://data-driven.janweinert.com/)
 - [The 168-page book PDF](docs/book/the-theory-of-the-data-driven-organization-model.pdf)
 - [Editable manuscript](Manuscript/Model_Manuscript.md) and [individual chapters](Chapters/Model/)
 - [Common notation and assumptions](Outlines/Model/Model_Contract.md) and [chapter outline](Outlines/Model/Master_Outline.md)
