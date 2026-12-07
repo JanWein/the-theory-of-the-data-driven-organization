@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Theory of the Data-Driven Organization · Jan-Hendrik Weinert</title>
+  <meta name="description" content="An economics textbook and working model of how data creates value across decisions, domains and technical layers. Read the English book or explore the Ufer Mutual case.">
+  <meta name="theme-color" content="#12272c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Theory of the Data-Driven Organization">
+  <meta property="og:description" content="A model-based economics textbook by Jan-Hendrik Weinert.">
+  <link rel="icon" href="./assets/book-cover.png" type="image/png">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script type="module" src="./assets/site.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="frame masthead-inner">
+      <a class="author" href="https://janweinert.com/">Jan-Hendrik Weinert</a>
+      <nav aria-label="On this site">
+        <a href="#model">Model</a>
+        <a href="#contents">Contents</a>
+        <a href="#resources">Resources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="frame hero" aria-labelledby="book-title">
+      <div class="hero-copy">
+        <p class="edition">Model-based edition · December 2026</p>
+        <h1 id="book-title">The Theory of the <span>Data-Driven Organization</span></h1>
+        <p class="subtitle">How Data Creates Value Across Decisions, Domains, and Technical Layers</p>
+        <p class="intro">Follow a single decision from an insurance claims desk to the design of a data-driven organization. Each chapter changes an assumption and derives what that change is worth.</p>
+        <div class="actions">
+          <a class="button primary" href="./book/the-theory-of-the-data-driven-organization-model.pdf">Read the book <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="#model">Work through the model</a>
+        </div>
+      </div>
+      <figure class="cover">
+        <a href="./book/the-theory-of-the-data-driven-organization-model.pdf" aria-label="Read the model-based edition PDF">
+          <img src="./assets/book-cover.png" width="701" height="1000" alt="Cover of The Theory of the Data-Driven Organization">
+        </a>
+        <figcaption>168 pages <span aria-hidden="true">·</span> 52 chapters <span aria-hidden="true">·</span> 156 solved exercises</figcaption>
+      </figure>
+    </section>
+
+    <section class="model-section" id="model" aria-labelledby="model-title">
+      <div class="frame">
+        <div class="section-intro">
+          <h2 id="model-title">When does better evidence pay?</h2>
+          <p>Ufer Mutual can call a claimant early to avoid repeat work. A call has a cost, and only some cases benefit. Set the signal quality, usable coverage and call capacity to see which actions add value.</p>
+        </div>
+        <div class="model-panel">
+          <div class="scenarios" role="group" aria-label="Load a chapter example">
+            <button type="button" data-preset="benchmark" aria-pressed="true">Chapter 1 benchmark</button>
+            <button type="button" data-preset="mesh" aria-pressed="false">Capstone mesh</button>
+            <button type="button" data-preset="ai" aria-pressed="false">Capstone mesh with AI</button>
+          </div>
+          <div class="model-grid">
+            <div class="controls">
+              <h3>Evidence and capacity</h3>
+
+              <div class="control">
+                <label for="alpha">True-positive rate <span aria-hidden="true">α</span></label>
+                <output id="alpha-readout" for="alpha">80%</output>
+                <input id="alpha" type="range" min="0" max="1" step=".01" value=".80">
+              </div>
+
+              <div class="control">
+                <label for="beta">False-positive rate <span aria-hidden="true">β</span></label>
+                <output id="beta-readout" for="beta">10%</output>
+                <input id="beta" type="range" min="0" max="1" step=".01" value=".10">
+              </div>
+
+              <div class="control">
+                <label for="coverage">Usable coverage <span aria-hidden="true">q</span></label>
+                <output id="coverage-readout" for="coverage">100%</output>
+                <input id="coverage" type="range" min="0" max="1" step=".01" value="1">
+              </div>
+
+              <div class="control">
+                <label for="capacity">Annual call capacity <span aria-hidden="true">B</span></label>
+                <output id="capacity-readout" for="capacity">2,400</output>
+                <input id="capacity" type="range" min="0" max="10000" step="1" value="2400">
+              </div>
+
+              <p class="assumptions" id="assumptions">10,000 notices · 20% can benefit · $50 benefit · $12 call cost · $20,000 annual data and operating cost.</p>
+            </div>
+
+            <div class="results">
+              <div class="net-result" aria-live="polite" aria-atomic="true">
+                <span>Annual net value</span>
+                <strong id="net-value">$31,200</strong>
+                <p id="net-context">Against the best policy without the new signal</p>
+              </div>
+
+              <table class="results-table">
+                <caption>Allocation by observation</caption>
+                <thead><tr><th scope="col">Evidence</th><th scope="col">Chance of benefit</th><th scope="col">Calls</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Positive</th><td id="positive-posterior">66.7%</td><td id="positive-calls">2,400</td></tr>
+                  <tr><th scope="row">Negative</th><td id="negative-posterior">5.3%</td><td id="negative-calls">0</td></tr>
+                  <tr><th scope="row">Unavailable</th><td id="missing-posterior">20%</td><td id="missing-calls">0</td></tr>
+                </tbody>
+              </table>
+
+              <div class="value-pair">
+                <div><span>Gain before system costs</span><strong id="gross-value">$51,200</strong></div>
+                <div><span>Annual system costs</span><strong id="operating-cost">$20,000</strong></div>
+              </div>
+            </div>
+          </div>
+          <p class="model-note">Figures use illustrative US dollars and expected volumes. Usable coverage is independent of underlying case type and signal. The planner allocates available calls to the highest positive expected net benefit first. <a href="./book/the-theory-of-the-data-driven-organization-model.pdf#page=120">Read the capstone derivation <span aria-hidden="true">↗</span></a></p>
+          <noscript><p class="model-note">The table shows the default benchmark. Enable JavaScript to change the inputs.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="frame contents" id="contents" aria-labelledby="contents-title">
+      <div class="section-intro">
+        <h2 id="contents-title">Contents</h2>
+        <p>Eight parts develop the same decision model. Each link opens the named part in the PDF.</p>
+      </div>
+      <ol class="chapters">
+          <li><a href="./book/the-theory-of-the-data-driven-organization-model.pdf#page=7"><strong>Information, decisions, and evidence</strong><span>Value of information, uncertainty, causality and investment.</span><b aria-hidden="true">↗</b></a></li>
+          <li><a href="./book/the-theory-of-the-data-driven-organization-model.pdf#page=26"><strong>Vertical coordination</strong><span>Decision rights, queues, incentives and portfolio risk.</span><b aria-hidden="true">↗</b></a></li>
+          <li><a href="./book/the-theory-of-the-data-driven-organization-model.pdf#page=39"><strong>Horizontal collaboration</strong><span>Domains, semantics, catalogues, contracts and sharing.</span><b aria-hidden="true">↗</b></a></li>
+          <li><a href="./book/the-theory-of-the-data-driven-organization-model.pdf#page=52"><strong>Data engineering</strong><span>Transactions, integration, reliability and platform economics.</span><b aria-hidden="true">↗</b></a></li>
+          <li><a href="./book/the-theory-of-the-data-driven-organization-model.pdf#page=67"><strong>Data Mesh and governance</strong><span>Ownership, auditability, privacy and exit.</span><b aria-hidden="true">↗</b></a></li>
+          <li><a href="./book/the-theory-of-the-data-driven-organization-model.pdf#page=82"><strong>Statistical learning and AI</strong><span>Learning, retrieval, agentic systems and assurance.</span><b aria-hidden="true">↗</b></a></li>
+          <li><a href="./book/the-theory-of-the-data-driven-organization-model.pdf#page=100"><strong>Sector applications</strong><span>Insurance, banking, health, the public sector and more.</span><b aria-hidden="true">↗</b></a></li>
+          <li><a href="./book/the-theory-of-the-data-driven-organization-model.pdf#page=117"><strong>Transformation and the capstone</strong><span>Migration and the joint choice of architecture and capacity.</span><b aria-hidden="true">↗</b></a></li>
+      </ol>
+    </section>
+
+    <section class="frame resources" id="resources" aria-labelledby="resources-title">
+      <div class="section-intro">
+        <h2 id="resources-title">Work with the book</h2>
+      </div>
+      <ul class="resource-list">
+        <li><a href="./book/the-theory-of-the-data-driven-organization-model.pdf#page=124">Worked solutions <span aria-hidden="true">↗</span></a><p>Solutions to all chapter exercises.</p></li>
+        <li><a href="https://github.com/JanWein/the-theory-of-the-data-driven-organization/blob/main/Outlines/Model/Model_Contract.md">Notation and assumptions <span aria-hidden="true">↗</span></a><p>Symbols, benchmark values and conditions for applying the model.</p></li>
+        <li><a href="https://github.com/JanWein/the-theory-of-the-data-driven-organization/tree/main/Lab">Offline agent labs <span aria-hidden="true">↗</span></a><p>Synthetic cases for testing evidence, approval and recovery.</p></li>
+        <li><a href="https://github.com/JanWein/the-theory-of-the-data-driven-organization">Manuscript and source files <span aria-hidden="true">↗</span></a><p>Chapter sources, figures and reproducible build instructions.</p></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="frame footer-inner">
+      <p>© 2026 Jan-Hendrik Weinert</p>
+      <a href="https://janweinert.com/#books">Author’s website</a>
+      <a href="https://theory-of-insurance.janweinert.com/">The Theory of Insurance</a>
+      <a href="https://github.com/JanWein/the-theory-of-the-data-driven-organization">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

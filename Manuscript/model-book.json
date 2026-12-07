@@ -1,0 +1,172 @@
+{
+  "title": "The Theory of the Data-Driven Organization",
+  "subtitle": "How Data Creates Value Across Decisions, Domains, and Technical Layers",
+  "date": "Model-Based Edition · December 2026",
+  "frontmatter": [
+    "Manuscript/Model_Preface.md"
+  ],
+  "parts": [
+    {
+      "title": "Information, Decisions, and Evidence",
+      "summary": "Begin with an action and a binary signal. Add time, imperfect measurement, causal identification, and investment.",
+      "chapters": [
+        "Chapters/Model/01-information-value.md",
+        "Chapters/Model/02-data-economics.md",
+        "Chapters/Model/03-uncertainty.md",
+        "Chapters/Model/04-sequential-learning.md",
+        "Chapters/Model/05-measurement.md",
+        "Chapters/Model/06-causal-evidence.md",
+        "Chapters/Model/07-causal-transport.md",
+        "Chapters/Model/08-investment.md"
+      ]
+    },
+    {
+      "title": "Vertical Coordination and Organizational Design",
+      "summary": "Let decision rights, time, metrics, and incentives change which value can be realized.",
+      "chapters": [
+        "Chapters/Model/09-decision-rights.md",
+        "Chapters/Model/10-process-flow.md",
+        "Chapters/Model/11-metrics.md",
+        "Chapters/Model/12-people.md",
+        "Chapters/Model/13-strategy.md",
+        "Chapters/Model/14-portfolio.md"
+      ]
+    },
+    {
+      "title": "Horizontal Collaboration and Data Management",
+      "summary": "Let different owners invest, exchange evidence, and deliver an interpretation.",
+      "chapters": [
+        "Chapters/Model/15-domains.md",
+        "Chapters/Model/16-semantics.md",
+        "Chapters/Model/17-metadata.md",
+        "Chapters/Model/18-data-products.md",
+        "Chapters/Model/19-decision-interfaces.md",
+        "Chapters/Model/20-ecosystems.md"
+      ]
+    },
+    {
+      "title": "Data Engineering and Technical Layers",
+      "summary": "Locate the actual reliability, timing, cost, and integrity guarantees of usable evidence.",
+      "chapters": [
+        "Chapters/Model/21-platforms.md",
+        "Chapters/Model/22-database-systems.md",
+        "Chapters/Model/23-analytical-models.md",
+        "Chapters/Model/24-virtualization.md",
+        "Chapters/Model/25-integration.md",
+        "Chapters/Model/26-dataops.md",
+        "Chapters/Model/27-platform-economics.md"
+      ]
+    },
+    {
+      "title": "Data Mesh, Governance, and Institutional Trust",
+      "summary": "Compare ownership and permission regimes under shared costs, correlated failures, and explicit limits.",
+      "chapters": [
+        "Chapters/Model/28-data-mesh.md",
+        "Chapters/Model/29-mesh-adoption.md",
+        "Chapters/Model/30-federated-governance.md",
+        "Chapters/Model/31-privacy-fairness.md",
+        "Chapters/Model/32-security-privacy-engineering.md",
+        "Chapters/Model/33-resilience.md",
+        "Chapters/Model/34-sovereignty.md"
+      ]
+    },
+    {
+      "title": "Statistical Learning, Generative AI, and Agents",
+      "summary": "Let learned evidence, verification, delegation, and execution change the action and its consequences.",
+      "chapters": [
+        "Chapters/Model/35-statistical-learning.md",
+        "Chapters/Model/36-mlops.md",
+        "Chapters/Model/37-generative-ai.md",
+        "Chapters/Model/38-knowledge-multimodal.md",
+        "Chapters/Model/39-foundation-evaluation.md",
+        "Chapters/Model/40-agentic-systems.md",
+        "Chapters/Model/41-agent-execution.md",
+        "Chapters/Model/42-ai-assurance.md"
+      ]
+    },
+    {
+      "title": "Applications and Sector Institutions",
+      "summary": "Change the asset, the mandate, and the constraint while keeping the decision account visible.",
+      "chapters": [
+        "Chapters/Model/43-insurance.md",
+        "Chapters/Model/44-industry-retail.md",
+        "Chapters/Model/45-banking.md",
+        "Chapters/Model/46-digital-products.md",
+        "Chapters/Model/47-public-services.md",
+        "Chapters/Model/48-healthcare.md",
+        "Chapters/Model/49-workforce.md",
+        "Chapters/Model/50-energy-climate.md"
+      ]
+    },
+    {
+      "title": "Migration, Transformation, and the Capstone",
+      "summary": "Compare feasible designs over time and reopen the investment with combined evidence.",
+      "chapters": [
+        "Chapters/Model/51-migration.md",
+        "Chapters/Model/52-transformation.md"
+      ]
+    }
+  ],
+  "solutions": [
+    "Appendices/Model/solutions-01.md",
+    "Appendices/Model/solutions-02.md",
+    "Appendices/Model/solutions-03.md",
+    "Appendices/Model/solutions-04.md",
+    "Appendices/Model/solutions-05.md",
+    "Appendices/Model/solutions-06.md",
+    "Appendices/Model/solutions-07.md",
+    "Appendices/Model/solutions-08.md",
+    "Appendices/Model/solutions-09.md",
+    "Appendices/Model/solutions-10.md",
+    "Appendices/Model/solutions-11.md",
+    "Appendices/Model/solutions-12.md",
+    "Appendices/Model/solutions-13.md",
+    "Appendices/Model/solutions-14.md",
+    "Appendices/Model/solutions-15.md",
+    "Appendices/Model/solutions-16.md",
+    "Appendices/Model/solutions-17.md",
+    "Appendices/Model/solutions-18.md",
+    "Appendices/Model/solutions-19.md",
+    "Appendices/Model/solutions-20.md",
+    "Appendices/Model/solutions-21.md",
+    "Appendices/Model/solutions-22.md",
+    "Appendices/Model/solutions-23.md",
+    "Appendices/Model/solutions-24.md",
+    "Appendices/Model/solutions-25.md",
+    "Appendices/Model/solutions-26.md",
+    "Appendices/Model/solutions-27.md",
+    "Appendices/Model/solutions-28.md",
+    "Appendices/Model/solutions-29.md",
+    "Appendices/Model/solutions-30.md",
+    "Appendices/Model/solutions-31.md",
+    "Appendices/Model/solutions-32.md",
+    "Appendices/Model/solutions-33.md",
+    "Appendices/Model/solutions-34.md",
+    "Appendices/Model/solutions-35.md",
+    "Appendices/Model/solutions-36.md",
+    "Appendices/Model/solutions-37.md",
+    "Appendices/Model/solutions-38.md",
+    "Appendices/Model/solutions-39.md",
+    "Appendices/Model/solutions-40.md",
+    "Appendices/Model/solutions-41.md",
+    "Appendices/Model/solutions-42.md",
+    "Appendices/Model/solutions-43.md",
+    "Appendices/Model/solutions-44.md",
+    "Appendices/Model/solutions-45.md",
+    "Appendices/Model/solutions-46.md",
+    "Appendices/Model/solutions-47.md",
+    "Appendices/Model/solutions-48.md",
+    "Appendices/Model/solutions-49.md",
+    "Appendices/Model/solutions-50.md",
+    "Appendices/Model/solutions-51.md",
+    "Appendices/Model/solutions-52.md"
+  ],
+  "appendices": [
+    "Appendices/Model/Model-Tools.md",
+    "Appendices/Model/Offline-Lab.md",
+    "Appendices/Model/Review-Problems.md",
+    "Appendices/Model/Model-Atlas.md",
+    "Appendices/Model/Glossary.md"
+  ],
+  "compact_exercises": true
+}

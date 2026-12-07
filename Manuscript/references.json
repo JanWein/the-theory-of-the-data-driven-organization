@@ -1,0 +1,4319 @@
+[
+  {
+    "id": "aalst2016",
+    "type": "book",
+    "title": "Process Mining: Data Science in Action",
+    "author": [
+      {
+        "given": "Wil M. P.",
+        "family": "van der Aalst"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "publisher": "Springer",
+    "edition": "2",
+    "DOI": "10.1007/978-3-662-49851-4",
+    "URL": "https://doi.org/10.1007/978-3-662-49851-4"
+  },
+  {
+    "id": "akidau2015",
+    "type": "article-journal",
+    "title": "The Dataflow Model: A Practical Approach to Balancing Correctness, Latency, and Cost in Massive-Scale, Unbounded, Out-of-Order Data Processing",
+    "author": [
+      {
+        "given": "Tyler",
+        "family": "Akidau"
+      },
+      {
+        "given": "Robert",
+        "family": "Bradshaw"
+      },
+      {
+        "given": "Craig",
+        "family": "Chambers"
+      },
+      {
+        "given": "Slava",
+        "family": "Chernyak"
+      },
+      {
+        "given": "Rafael J.",
+        "family": "Fernández-Moctezuma"
+      },
+      {
+        "given": "Reuven",
+        "family": "Lax"
+      },
+      {
+        "given": "Sam",
+        "family": "McVeety"
+      },
+      {
+        "given": "Daniel",
+        "family": "Mills"
+      },
+      {
+        "given": "Frances",
+        "family": "Perry"
+      },
+      {
+        "given": "Eric",
+        "family": "Schmidt"
+      },
+      {
+        "given": "Sam",
+        "family": "Whittle"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the VLDB Endowment",
+    "volume": "8",
+    "issue": "12",
+    "page": "1792-1803",
+    "DOI": "10.14778/2824032.2824076",
+    "URL": "https://doi.org/10.14778/2824032.2824076"
+  },
+  {
+    "id": "akidau2018",
+    "type": "book",
+    "title": "Streaming Systems: The What, Where, When, and How of Large-Scale Data Processing",
+    "author": [
+      {
+        "given": "Tyler",
+        "family": "Akidau"
+      },
+      {
+        "given": "Slava",
+        "family": "Chernyak"
+      },
+      {
+        "given": "Reuven",
+        "family": "Lax"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "publisher": "O'Reilly Media",
+    "URL": "https://www.oreilly.com/library/view/streaming-systems/9781491983867/"
+  },
+  {
+    "id": "albada2025",
+    "type": "book",
+    "title": "Building Applications with AI Agents: Designing and Implementing Multiagent Systems",
+    "author": [
+      {
+        "given": "Michael",
+        "family": "Albada"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "publisher": "O’Reilly Media",
+    "URL": "https://www.oreilly.com/library/view/building-applications-with/9781098176495/"
+  },
+  {
+    "id": "ameisen2020",
+    "type": "book",
+    "title": "Building Machine Learning Powered Applications: Going from Idea to Product",
+    "author": [
+      {
+        "given": "Emmanuel",
+        "family": "Ameisen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "publisher": "O’Reilly Media",
+    "URL": "https://www.oreilly.com/library/view/building-machine-learning/9781492045106/"
+  },
+  {
+    "id": "amershi2019",
+    "type": "article-journal",
+    "title": "Guidelines for Human-AI Interaction",
+    "author": [
+      {
+        "given": "Saleema",
+        "family": "Amershi"
+      },
+      {
+        "given": "Dan",
+        "family": "Weld"
+      },
+      {
+        "given": "Mihaela",
+        "family": "Vorvoreanu"
+      },
+      {
+        "given": "Adam",
+        "family": "Fourney"
+      },
+      {
+        "given": "Besmira",
+        "family": "Nushi"
+      },
+      {
+        "given": "Penny",
+        "family": "Collisson"
+      },
+      {
+        "given": "Jina",
+        "family": "Suh"
+      },
+      {
+        "given": "Shamsi",
+        "family": "Iqbal"
+      },
+      {
+        "given": "Paul N.",
+        "family": "Bennett"
+      },
+      {
+        "given": "Kori",
+        "family": "Inkpen"
+      },
+      {
+        "given": "Jaime",
+        "family": "Teevan"
+      },
+      {
+        "given": "Ruth",
+        "family": "Kikin-Gil"
+      },
+      {
+        "given": "Eric",
+        "family": "Horvitz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems",
+    "URL": "https://doi.org/10.1145/3290605.3300233"
+  },
+  {
+    "id": "angelopoulosbates2023",
+    "type": "article-journal",
+    "title": "Conformal Prediction: A Gentle Introduction",
+    "author": [
+      {
+        "given": "Anastasios N.",
+        "family": "Angelopoulos"
+      },
+      {
+        "given": "Stephen",
+        "family": "Bates"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Foundations and Trends in Machine Learning",
+    "volume": "16",
+    "issue": "4",
+    "page": "494–591",
+    "DOI": "10.1561/2200000101",
+    "URL": "https://doi.org/10.1561/2200000101"
+  },
+  {
+    "id": "angristimbensrubin1996",
+    "type": "article-journal",
+    "title": "Identification of Causal Effects Using Instrumental Variables",
+    "author": [
+      {
+        "given": "Joshua D.",
+        "family": "Angrist"
+      },
+      {
+        "given": "Guido W.",
+        "family": "Imbens"
+      },
+      {
+        "given": "Donald B.",
+        "family": "Rubin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "container-title": "Journal of the American Statistical Association",
+    "volume": "91",
+    "issue": "434",
+    "page": "444-455",
+    "DOI": "10.1080/01621459.1996.10476902",
+    "URL": "https://doi.org/10.1080/01621459.1996.10476902"
+  },
+  {
+    "id": "anthropicagents2024",
+    "type": "webpage",
+    "title": "Building Effective AI Agents",
+    "author": [
+      {
+        "given": "Erik",
+        "family": "Schluntz"
+      },
+      {
+        "given": "Barry",
+        "family": "Zhang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          12,
+          19
+        ]
+      ]
+    },
+    "container-title": "Anthropic",
+    "URL": "https://www.anthropic.com/research/building-effective-agents"
+  },
+  {
+    "id": "armbrust2021",
+    "type": "paper-conference",
+    "title": "Lakehouse: A New Generation of Open Platforms that Unify Data Warehousing and Advanced Analytics",
+    "author": [
+      {
+        "given": "Michael",
+        "family": "Armbrust"
+      },
+      {
+        "given": "Ali",
+        "family": "Ghodsi"
+      },
+      {
+        "given": "Reynold",
+        "family": "Xin"
+      },
+      {
+        "given": "Matei",
+        "family": "Zaharia"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Conference on Innovative Data Systems Research",
+    "URL": "https://www.cidrdb.org/cidr2021/papers/cidr2021_paper17.pdf"
+  },
+  {
+    "id": "arrow1951",
+    "type": "article-journal",
+    "title": "Optimal Inventory Policy",
+    "author": [
+      {
+        "given": "Kenneth J.",
+        "family": "Arrow"
+      },
+      {
+        "given": "Theodore",
+        "family": "Harris"
+      },
+      {
+        "given": "Jacob",
+        "family": "Marschak"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1951
+        ]
+      ]
+    },
+    "container-title": "Econometrica 19(3), 250–272",
+    "URL": "https://doi.org/10.2307/1906813"
+  },
+  {
+    "id": "atheyimbens2017",
+    "type": "chapter",
+    "title": "The Econometrics of Randomized Experiments",
+    "author": [
+      {
+        "given": "Susan",
+        "family": "Athey"
+      },
+      {
+        "given": "Guido W.",
+        "family": "Imbens"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Handbook of Economic Field Experiments, vol. 1",
+    "URL": "https://doi.org/10.1016/bs.hefe.2016.10.003"
+  },
+  {
+    "id": "awati2023",
+    "type": "book",
+    "title": "Data Science and Analytics Strategy: An Emergent Design Approach",
+    "author": [
+      {
+        "given": "Kailash",
+        "family": "Awati"
+      },
+      {
+        "given": "Alexander",
+        "family": "Scriven"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "publisher": "Chapman & Hall/CRC",
+    "DOI": "10.1201/9781003260158",
+    "URL": "https://doi.org/10.1201/9781003260158"
+  },
+  {
+    "id": "bailis2015",
+    "type": "article-journal",
+    "title": "Coordination Avoidance in Database Systems",
+    "author": [
+      {
+        "given": "Peter",
+        "family": "Bailis"
+      },
+      {
+        "given": "Alan",
+        "family": "Fekete"
+      },
+      {
+        "given": "Michael J.",
+        "family": "Franklin"
+      },
+      {
+        "given": "Ali",
+        "family": "Ghodsi"
+      },
+      {
+        "given": "Joseph M.",
+        "family": "Hellerstein"
+      },
+      {
+        "given": "Ion",
+        "family": "Stoica"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the VLDB Endowment",
+    "volume": "8",
+    "issue": "3",
+    "page": "185-196",
+    "DOI": "10.14778/2735508.2735509",
+    "URL": "https://doi.org/10.14778/2735508.2735509"
+  },
+  {
+    "id": "bansal2021",
+    "type": "paper-conference",
+    "title": "Does the Whole Exceed Its Parts? The Effect of AI Explanations on Complementary Team Performance",
+    "author": [
+      {
+        "given": "Gagan",
+        "family": "Bansal"
+      },
+      {
+        "given": "Tongshuang",
+        "family": "Wu"
+      },
+      {
+        "given": "Joyce",
+        "family": "Zhou"
+      },
+      {
+        "given": "Raymond",
+        "family": "Fok"
+      },
+      {
+        "given": "Besmira",
+        "family": "Nushi"
+      },
+      {
+        "given": "Ece",
+        "family": "Kamar"
+      },
+      {
+        "given": "Marco Tulio",
+        "family": "Ribeiro"
+      },
+      {
+        "given": "Daniel",
+        "family": "Weld"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems",
+    "publisher": "ACM",
+    "DOI": "10.1145/3411764.3445717",
+    "URL": "https://doi.org/10.1145/3411764.3445717"
+  },
+  {
+    "id": "bcbs239",
+    "type": "report",
+    "title": "Principles for Effective Risk Data Aggregation and Risk Reporting",
+    "author": [
+      {
+        "literal": "Basel Committee on Banking Supervision"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          1
+        ]
+      ]
+    },
+    "publisher": "Bank for International Settlements",
+    "number": "BCBS 239",
+    "URL": "https://www.bis.org/publications/201301-guidelines-principles-effective-risk-data-aggregation-and-risk-reporting"
+  },
+  {
+    "id": "bcbs239followup2026",
+    "type": "report",
+    "title": "Implementation of the Principles for Effective Risk Data Aggregation and Risk Reporting (BCBS 239 Principles)",
+    "author": [
+      {
+        "literal": "Basel Committee on Banking Supervision"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          6
+        ]
+      ]
+    },
+    "publisher": "Bank for International Settlements",
+    "number": "BCBS Newsletter 36",
+    "URL": "https://www.bis.org/publications/implementation-principles-effective-risk-data-aggregation-and-risk-reporting-bcbs-239-principles"
+  },
+  {
+    "id": "bellemare2023",
+    "type": "book",
+    "title": "Building an Event-Driven Data Mesh: Patterns for Designing & Building Event-Driven Architectures",
+    "author": [
+      {
+        "given": "Adam",
+        "family": "Bellemare"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "publisher": "O'Reilly Media",
+    "URL": "https://www.oreilly.com/library/view/building-an-event-driven/9781098127596/"
+  },
+  {
+    "id": "blackwell1953",
+    "type": "article-journal",
+    "title": "Equivalent Comparisons of Experiments",
+    "author": [
+      {
+        "given": "David",
+        "family": "Blackwell"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1953
+        ]
+      ]
+    },
+    "container-title": "Annals of Mathematical Statistics 24(2), 265–272",
+    "URL": "https://doi.org/10.1214/aoms/1177729032"
+  },
+  {
+    "id": "bode2023",
+    "type": "report",
+    "title": "Towards Avoiding the Data Mess: Industry Insights from Data Mesh Implementations",
+    "author": [
+      {
+        "given": "Jan",
+        "family": "Bode"
+      },
+      {
+        "given": "Niklas",
+        "family": "Kühl"
+      },
+      {
+        "given": "Dominik",
+        "family": "Kreuzberger"
+      },
+      {
+        "given": "Sebastian",
+        "family": "Hirschl"
+      },
+      {
+        "given": "Carsten",
+        "family": "Holtmann"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "publisher": "arXiv:2302.01713",
+    "URL": "https://arxiv.org/abs/2302.01713"
+  },
+  {
+    "id": "boehm2019",
+    "type": "book",
+    "title": "Data Management in Machine Learning Systems",
+    "author": [
+      {
+        "given": "Matthias",
+        "family": "Boehm"
+      },
+      {
+        "given": "Arun",
+        "family": "Kumar"
+      },
+      {
+        "given": "Jun",
+        "family": "Yang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "publisher": "Morgan & Claypool Publishers",
+    "DOI": "10.2200/S00895ED1V01Y201901DTM057",
+    "URL": "https://link.springer.com/book/10.1007/978-3-031-01869-5"
+  },
+  {
+    "id": "boyd2004",
+    "type": "book",
+    "title": "Convex Optimization",
+    "author": [
+      {
+        "given": "Stephen",
+        "family": "Boyd"
+      },
+      {
+        "given": "Lieven",
+        "family": "Vandenberghe"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "publisher": "Cambridge University Press",
+    "DOI": "10.1017/CBO9780511804441",
+    "URL": "https://doi.org/10.1017/CBO9780511804441"
+  },
+  {
+    "id": "brynjolfssonjcurve2021",
+    "type": "article-journal",
+    "title": "The Productivity J-Curve: How Intangibles Complement General Purpose Technologies",
+    "author": [
+      {
+        "given": "Erik",
+        "family": "Brynjolfsson"
+      },
+      {
+        "given": "Daniel",
+        "family": "Rock"
+      },
+      {
+        "given": "Chad",
+        "family": "Syverson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "American Economic Journal: Macroeconomics",
+    "volume": "13",
+    "issue": "1",
+    "page": "333-372",
+    "DOI": "10.1257/mac.20180386",
+    "URL": "https://doi.org/10.1257/mac.20180386"
+  },
+  {
+    "id": "brynjolfssonwork2025",
+    "type": "article-journal",
+    "title": "Generative AI at Work",
+    "author": [
+      {
+        "given": "Erik",
+        "family": "Brynjolfsson"
+      },
+      {
+        "given": "Danielle",
+        "family": "Li"
+      },
+      {
+        "given": "Lindsey",
+        "family": "Raymond"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "The Quarterly Journal of Economics",
+    "volume": "140",
+    "issue": "2",
+    "page": "889–942",
+    "DOI": "10.1093/qje/qjae044",
+    "URL": "https://doi.org/10.1093/qje/qjae044"
+  },
+  {
+    "id": "bucinca2021",
+    "type": "article-journal",
+    "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-Assisted Decision-Making",
+    "author": [
+      {
+        "given": "Zana",
+        "family": "Buçinca"
+      },
+      {
+        "given": "Maja Barbara",
+        "family": "Malaya"
+      },
+      {
+        "given": "Krzysztof Z.",
+        "family": "Gajos"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM on Human-Computer Interaction",
+    "volume": "5",
+    "issue": "CSCW1",
+    "page": "1-21",
+    "DOI": "10.1145/3449287",
+    "URL": "https://doi.org/10.1145/3449287"
+  },
+  {
+    "id": "bullwhip1997",
+    "type": "article-journal",
+    "title": "Information Distortion in a Supply Chain: The Bullwhip Effect",
+    "author": [
+      {
+        "given": "Hau L.",
+        "family": "Lee"
+      },
+      {
+        "given": "V.",
+        "family": "Padmanabhan"
+      },
+      {
+        "given": "Seungjin",
+        "family": "Whang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1997,
+          4
+        ]
+      ]
+    },
+    "container-title": "Management Science",
+    "volume": "43",
+    "issue": "4",
+    "page": "546–558",
+    "DOI": "10.1287/mnsc.43.4.546",
+    "URL": "https://doi.org/10.1287/mnsc.43.4.546"
+  },
+  {
+    "id": "callawaysantanna2021",
+    "type": "article-journal",
+    "title": "Difference-in-Differences with Multiple Time Periods",
+    "author": [
+      {
+        "given": "Brantly",
+        "family": "Callaway"
+      },
+      {
+        "given": "Pedro H. C.",
+        "family": "Sant’Anna"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Journal of Econometrics",
+    "volume": "225",
+    "issue": "2",
+    "page": "200-230",
+    "DOI": "10.1016/j.jeconom.2020.12.001",
+    "URL": "https://doi.org/10.1016/j.jeconom.2020.12.001"
+  },
+  {
+    "id": "cdo2021",
+    "type": "book",
+    "title": "The Chief Data Officer's Playbook",
+    "author": [
+      {
+        "given": "Caroline",
+        "family": "Carruthers"
+      },
+      {
+        "given": "Peter",
+        "family": "Jackson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "publisher": "Facet Publishing",
+    "edition": "2",
+    "DOI": "10.29085/9781783304752",
+    "URL": "https://doi.org/10.29085/9781783304752"
+  },
+  {
+    "id": "coase1937",
+    "type": "article-journal",
+    "title": "The Nature of the Firm",
+    "author": [
+      {
+        "given": "R. H.",
+        "family": "Coase"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1937
+        ]
+      ]
+    },
+    "container-title": "Economica",
+    "volume": "4",
+    "issue": "16",
+    "page": "386-405",
+    "DOI": "10.1111/j.1468-0335.1937.tb00002.x",
+    "URL": "https://doi.org/10.1111/j.1468-0335.1937.tb00002.x"
+  },
+  {
+    "id": "codd1970",
+    "type": "article-journal",
+    "title": "A Relational Model of Data for Large Shared Data Banks",
+    "author": [
+      {
+        "given": "E. F.",
+        "family": "Codd"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1970
+        ]
+      ]
+    },
+    "container-title": "Communications of the ACM",
+    "volume": "13",
+    "issue": "6",
+    "page": "377-387",
+    "DOI": "10.1145/362384.362685",
+    "URL": "https://doi.org/10.1145/362384.362685"
+  },
+  {
+    "id": "cohen1960",
+    "type": "article-journal",
+    "title": "A Coefficient of Agreement for Nominal Scales",
+    "author": [
+      {
+        "given": "Jacob",
+        "family": "Cohen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1960
+        ]
+      ]
+    },
+    "container-title": "Educational and Psychological Measurement",
+    "volume": "20",
+    "issue": "1",
+    "page": "37-46",
+    "DOI": "10.1177/001316446002000104",
+    "URL": "https://doi.org/10.1177/001316446002000104"
+  },
+  {
+    "id": "damour2022",
+    "type": "article-journal",
+    "title": "Underspecification Presents Challenges for Credibility in Modern Machine Learning",
+    "author": [
+      {
+        "given": "Alexander",
+        "family": "D’Amour"
+      },
+      {
+        "given": "Katherine",
+        "family": "Heller"
+      },
+      {
+        "given": "Dan",
+        "family": "Moldovan"
+      },
+      {
+        "given": "Ben",
+        "family": "Adlam"
+      },
+      {
+        "given": "Babak",
+        "family": "Alipanahi"
+      },
+      {
+        "given": "Alex",
+        "family": "Beutel"
+      },
+      {
+        "given": "Christina",
+        "family": "Chen"
+      },
+      {
+        "given": "Jonathan",
+        "family": "Deaton"
+      },
+      {
+        "given": "Jacob",
+        "family": "Eisenstein"
+      },
+      {
+        "given": "Matthew D.",
+        "family": "Hoffman"
+      },
+      {
+        "given": "Farhad",
+        "family": "Hormozdiari"
+      },
+      {
+        "given": "Neil",
+        "family": "Houlsby"
+      },
+      {
+        "given": "Shaobo",
+        "family": "Hou"
+      },
+      {
+        "given": "Ghassen",
+        "family": "Jerfel"
+      },
+      {
+        "given": "Alan",
+        "family": "Karthikesalingam"
+      },
+      {
+        "given": "Mario",
+        "family": "Lucic"
+      },
+      {
+        "given": "Yian",
+        "family": "Ma"
+      },
+      {
+        "given": "Cory",
+        "family": "McLean"
+      },
+      {
+        "given": "Diana",
+        "family": "Mincu"
+      },
+      {
+        "given": "Akinori",
+        "family": "Mitani"
+      },
+      {
+        "given": "Andrea",
+        "family": "Montanari"
+      },
+      {
+        "given": "Zachary",
+        "family": "Nado"
+      },
+      {
+        "given": "Vivek",
+        "family": "Natarajan"
+      },
+      {
+        "given": "Christopher",
+        "family": "Nielson"
+      },
+      {
+        "given": "Thomas F.",
+        "family": "Osborne"
+      },
+      {
+        "given": "Rajiv",
+        "family": "Raman"
+      },
+      {
+        "given": "Kim",
+        "family": "Ramasamy"
+      },
+      {
+        "given": "Rory",
+        "family": "Sayres"
+      },
+      {
+        "given": "Jessica",
+        "family": "Schrouff"
+      },
+      {
+        "given": "Martin",
+        "family": "Seneviratne"
+      },
+      {
+        "given": "Shannon",
+        "family": "Sequeira"
+      },
+      {
+        "given": "Harini",
+        "family": "Suresh"
+      },
+      {
+        "given": "Victor",
+        "family": "Veitch"
+      },
+      {
+        "given": "Max",
+        "family": "Vladymyrov"
+      },
+      {
+        "given": "Xuezhi",
+        "family": "Wang"
+      },
+      {
+        "given": "Kellie",
+        "family": "Webster"
+      },
+      {
+        "given": "Steve",
+        "family": "Yadlowsky"
+      },
+      {
+        "given": "Taedong",
+        "family": "Yun"
+      },
+      {
+        "given": "Xiaohua",
+        "family": "Zhai"
+      },
+      {
+        "given": "D.",
+        "family": "Sculley"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Journal of Machine Learning Research",
+    "volume": "23",
+    "issue": "226",
+    "page": "1–61",
+    "URL": "https://www.jmlr.org/papers/v23/20-1335.html"
+  },
+  {
+    "id": "damschroder2022",
+    "type": "article-journal",
+    "title": "The Updated Consolidated Framework for Implementation Research Based on User Feedback",
+    "author": [
+      {
+        "given": "Laura J.",
+        "family": "Damschroder"
+      },
+      {
+        "given": "Caitlin M.",
+        "family": "Reardon"
+      },
+      {
+        "given": "Marilla A.",
+        "family": "Opra Widerquist"
+      },
+      {
+        "given": "Julie",
+        "family": "Lowery"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          10,
+          29
+        ]
+      ]
+    },
+    "container-title": "Implementation Science",
+    "volume": "17",
+    "issue": "1",
+    "page": "75",
+    "DOI": "10.1186/s13012-022-01245-0",
+    "URL": "https://doi.org/10.1186/s13012-022-01245-0"
+  },
+  {
+    "id": "datalayer2026",
+    "type": "report",
+    "title": "DataLayer: Current Architecture, Capabilities and Observed Boundaries",
+    "author": [
+      {
+        "literal": "Data Layer Project"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "Local project documentation reviewed December 7, 2026."
+  },
+  {
+    "id": "dehghani2020",
+    "type": "webpage",
+    "title": "Data Mesh Principles and Logical Architecture",
+    "author": [
+      {
+        "given": "Zhamak",
+        "family": "Dehghani"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "URL": "https://martinfowler.com/articles/data-mesh-principles.html"
+  },
+  {
+    "id": "dehghani2022",
+    "type": "book",
+    "title": "Data Mesh: Delivering Data-Driven Value at Scale",
+    "author": [
+      {
+        "given": "Zhamak",
+        "family": "Dehghani"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "publisher": "O'Reilly Media",
+    "URL": "https://www.oreilly.com/library/view/data-mesh/9781492092384/"
+  },
+  {
+    "id": "delonemclean2003",
+    "type": "article-journal",
+    "title": "The DeLone and McLean Model of Information Systems Success: A Ten-Year Update",
+    "author": [
+      {
+        "given": "William H.",
+        "family": "DeLone"
+      },
+      {
+        "given": "Ephraim R.",
+        "family": "McLean"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "container-title": "Journal of Management Information Systems",
+    "volume": "19",
+    "issue": "4",
+    "page": "9-30",
+    "DOI": "10.1080/07421222.2003.11045748",
+    "URL": "https://doi.org/10.1080/07421222.2003.11045748"
+  },
+  {
+    "id": "dora2022",
+    "type": "legislation",
+    "title": "Regulation (EU) 2022/2554 on Digital Operational Resilience for the Financial Sector (DORA)",
+    "author": [
+      {
+        "literal": "European Union"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          12,
+          14
+        ]
+      ]
+    },
+    "publisher": "EUR-Lex",
+    "URL": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  },
+  {
+    "id": "dudik2011",
+    "type": "paper-conference",
+    "title": "Doubly Robust Policy Evaluation and Learning",
+    "author": [
+      {
+        "given": "Miroslav",
+        "family": "Dudík"
+      },
+      {
+        "given": "John",
+        "family": "Langford"
+      },
+      {
+        "given": "Lihong",
+        "family": "Li"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 28th International Conference on Machine Learning",
+    "URL": "https://icml.cc/2011/papers/554_icmlpaper.pdf"
+  },
+  {
+    "id": "dwork2006",
+    "type": "paper-conference",
+    "title": "Calibrating Noise to Sensitivity in Private Data Analysis",
+    "author": [
+      {
+        "given": "Cynthia",
+        "family": "Dwork"
+      },
+      {
+        "given": "Frank",
+        "family": "McSherry"
+      },
+      {
+        "given": "Kobbi",
+        "family": "Nissim"
+      },
+      {
+        "given": "Adam",
+        "family": "Smith"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "container-title": "Theory of Cryptography",
+    "publisher": "Springer",
+    "page": "265-284",
+    "DOI": "10.1007/11681878_14",
+    "URL": "https://doi.org/10.1007/11681878_14"
+  },
+  {
+    "id": "edmondson1999",
+    "type": "article-journal",
+    "title": "Psychological Safety and Learning Behavior in Work Teams",
+    "author": [
+      {
+        "given": "Amy",
+        "family": "Edmondson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "container-title": "Administrative Science Quarterly 44(2), 350–383",
+    "URL": "https://doi.org/10.2307/2666999"
+  },
+  {
+    "id": "edpb2018",
+    "type": "report",
+    "title": "Guidelines on Automated Individual Decision-Making and Profiling for the Purposes of Regulation 2016/679",
+    "author": [
+      {
+        "literal": "Article 29 Data Protection Working Party"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "publisher": "WP251rev.01, endorsed by the European Data Protection Board",
+    "URL": "https://www.edpb.europa.eu/documents/guideline/automated-decision-making-and-profiling_en"
+  },
+  {
+    "id": "edpbtransfer2021",
+    "type": "report",
+    "title": "Recommendations 01/2020 on Measures That Supplement Transfer Tools to Ensure Compliance with the EU Level of Protection of Personal Data",
+    "author": [
+      {
+        "literal": "European Data Protection Board"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          6,
+          18
+        ]
+      ]
+    },
+    "publisher": "European Data Protection Board",
+    "version": "2.0",
+    "URL": "https://www.edpb.europa.eu/documents/recommendation/recommendations-012020-on-measures-that-supplement-transfer-tools-to_en"
+  },
+  {
+    "id": "eiopa2025",
+    "type": "report",
+    "title": "Opinion on Artificial Intelligence Governance and Risk Management",
+    "author": [
+      {
+        "literal": "European Insurance and Occupational Pensions Authority"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "publisher": "EIOPA-BoS-25/007",
+    "URL": "https://www.eiopa.europa.eu/publications/opinion-artificial-intelligence-governance-and-risk-management_en"
+  },
+  {
+    "id": "elemam2020",
+    "type": "book",
+    "title": "Practical Synthetic Data Generation: Balancing Privacy and the Broad Availability of Data",
+    "author": [
+      {
+        "given": "Khaled",
+        "family": "El Emam"
+      },
+      {
+        "given": "Lucy",
+        "family": "Mosquera"
+      },
+      {
+        "given": "Richard",
+        "family": "Hoptroff"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "publisher": "O’Reilly Media",
+    "URL": "https://www.oreilly.com/library/view/practical-synthetic-data/9781492072737/"
+  },
+  {
+    "id": "entsoe",
+    "type": "webpage",
+    "title": "Electricity Market Transparency",
+    "author": [
+      {
+        "literal": "European Network of Transmission System Operators for Electricity"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ]
+    },
+    "URL": "https://www.entsoe.eu/data/transparency-platform/"
+  },
+  {
+    "id": "euai2024",
+    "type": "legislation",
+    "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+    "author": [
+      {
+        "literal": "European Union"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "publisher": "EUR-Lex",
+    "URL": "https://eur-lex.europa.eu/eli/reg/2024/1689"
+  },
+  {
+    "id": "euaiomnibus2026",
+    "type": "legislation",
+    "title": "Regulation (EU) 2026/1744 (Digital Omnibus on AI)",
+    "author": [
+      {
+        "literal": "European Union"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          8
+        ]
+      ]
+    },
+    "publisher": "EUR-Lex",
+    "URL": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
+  },
+  {
+    "id": "eudataact",
+    "type": "legislation",
+    "title": "Regulation (EU) 2023/2854 (Data Act)",
+    "author": [
+      {
+        "literal": "European Union"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "publisher": "EUR-Lex",
+    "URL": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj"
+  },
+  {
+    "id": "eudga",
+    "type": "legislation",
+    "title": "Regulation (EU) 2022/868 (Data Governance Act)",
+    "author": [
+      {
+        "literal": "European Union"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "publisher": "EUR-Lex",
+    "URL": "https://eur-lex.europa.eu/eli/reg/2022/868/oj"
+  },
+  {
+    "id": "euehds",
+    "type": "legislation",
+    "title": "Regulation (EU) 2025/327 on the European Health Data Space",
+    "author": [
+      {
+        "literal": "European Union"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "publisher": "EUR-Lex",
+    "URL": "https://eur-lex.europa.eu/eli/reg/2025/327/oj"
+  },
+  {
+    "id": "eugdpr",
+    "type": "legislation",
+    "title": "Regulation (EU) 2016/679 (General Data Protection Regulation)",
+    "author": [
+      {
+        "literal": "European Union"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "publisher": "EUR-Lex",
+    "URL": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  },
+  {
+    "id": "euopendata2019",
+    "type": "legislation",
+    "title": "Directive (EU) 2019/1024 on Open Data and the Re-use of Public Sector Information (Recast)",
+    "author": [
+      {
+        "literal": "European Union"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          6,
+          20
+        ]
+      ]
+    },
+    "publisher": "EUR-Lex",
+    "container-title": "Official Journal of the European Union",
+    "volume": "L 172",
+    "page": "56–83",
+    "URL": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj/eng"
+  },
+  {
+    "id": "evans2003",
+    "type": "book",
+    "title": "Domain-Driven Design: Tackling Complexity in the Heart of Software",
+    "author": [
+      {
+        "given": "Eric",
+        "family": "Evans"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "publisher": "Addison-Wesley Professional",
+    "URL": "https://www.informit.com/store/domain-driven-design-tackling-complexity-in-the-heart-9780321125217"
+  },
+  {
+    "id": "fedsr262026",
+    "type": "report",
+    "title": "Revised Guidance on Model Risk Management",
+    "author": [
+      {
+        "literal": "Board of Governors of the Federal Reserve System"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          17
+        ]
+      ]
+    },
+    "publisher": "Division of Supervision and Regulation",
+    "number": "SR 26-2",
+    "URL": "https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm"
+  },
+  {
+    "id": "fedsr26scope2026",
+    "type": "report",
+    "title": "Supervisory Guidance on Model Risk Management",
+    "author": [
+      {
+        "literal": "Board of Governors of the Federal Reserve System"
+      },
+      {
+        "literal": "Federal Deposit Insurance Corporation"
+      },
+      {
+        "literal": "Office of the Comptroller of the Currency"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          17
+        ]
+      ]
+    },
+    "number": "Attachment to SR 26-2",
+    "URL": "https://www.federalreserve.gov/supervisionreg/srletters/SR2602a1.pdf"
+  },
+  {
+    "id": "fellegisunter1969",
+    "type": "article-journal",
+    "title": "A Theory for Record Linkage",
+    "author": [
+      {
+        "given": "Ivan P.",
+        "family": "Fellegi"
+      },
+      {
+        "given": "Alan B.",
+        "family": "Sunter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1969
+        ]
+      ]
+    },
+    "container-title": "Journal of the American Statistical Association",
+    "volume": "64",
+    "issue": "328",
+    "page": "1183-1210",
+    "DOI": "10.1080/01621459.1969.10501049",
+    "URL": "https://doi.org/10.1080/01621459.1969.10501049"
+  },
+  {
+    "id": "finopsunit",
+    "type": "webpage",
+    "title": "FinOps Framework: Unit Economics",
+    "author": [
+      {
+        "literal": "FinOps Foundation"
+      }
+    ],
+    "URL": "https://www.finops.org/framework/capabilities/unit-economics/"
+  },
+  {
+    "id": "focus2026",
+    "type": "report",
+    "title": "FinOps Open Cost and Usage Specification (FOCUS), Version 1.3",
+    "author": [
+      {
+        "literal": "FinOps Foundation"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "publisher": "FinOps Foundation",
+    "URL": "https://focus.finops.org/docs/specification/v1-3/"
+  },
+  {
+    "id": "fowler2021",
+    "type": "webpage",
+    "title": "Bitemporal History",
+    "author": [
+      {
+        "given": "Martin",
+        "family": "Fowler"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "URL": "https://martinfowler.com/articles/bitemporal-history.html"
+  },
+  {
+    "id": "fowlerstrangler",
+    "type": "webpage",
+    "title": "Original Strangler Fig Application",
+    "author": [
+      {
+        "given": "Martin",
+        "family": "Fowler"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004,
+          6,
+          29
+        ]
+      ]
+    },
+    "URL": "https://www.martinfowler.com/bliki/OriginalStranglerFigApplication.html"
+  },
+  {
+    "id": "galbraith1974",
+    "type": "article-journal",
+    "title": "Organization Design: An Information Processing View",
+    "author": [
+      {
+        "given": "Jay R.",
+        "family": "Galbraith"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1974
+        ]
+      ]
+    },
+    "container-title": "Interfaces 4(3), 28–36",
+    "URL": "https://doi.org/10.1287/inte.4.3.28"
+  },
+  {
+    "id": "gardner2021",
+    "type": "book",
+    "title": "The Rise of Logical Data Management: An Essential Data Strategy for Transforming Your Business in the Age of AI",
+    "author": [
+      {
+        "given": "Christopher",
+        "family": "Gardner"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "publisher": "O'Reilly Media",
+    "URL": "https://www.oreilly.com/library/view/the-rise-of/9781098176068/"
+  },
+  {
+    "id": "gilbertlynch2002",
+    "type": "article-journal",
+    "title": "Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+    "author": [
+      {
+        "given": "Seth",
+        "family": "Gilbert"
+      },
+      {
+        "given": "Nancy",
+        "family": "Lynch"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2002,
+          6
+        ]
+      ]
+    },
+    "container-title": "ACM SIGACT News",
+    "volume": "33",
+    "issue": "2",
+    "page": "51–59",
+    "DOI": "10.1145/564585.564601",
+    "URL": "https://doi.org/10.1145/564585.564601"
+  },
+  {
+    "id": "goldfarbtucker2019",
+    "type": "article-journal",
+    "title": "Digital Economics",
+    "author": [
+      {
+        "given": "Avi",
+        "family": "Goldfarb"
+      },
+      {
+        "given": "Catherine",
+        "family": "Tucker"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Journal of Economic Literature",
+    "volume": "57",
+    "issue": "1",
+    "page": "3-43",
+    "DOI": "10.1257/jel.20171452",
+    "URL": "https://doi.org/10.1257/jel.20171452"
+  },
+  {
+    "id": "gordon2019",
+    "type": "article-journal",
+    "title": "A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook",
+    "author": [
+      {
+        "given": "Brett R.",
+        "family": "Gordon"
+      },
+      {
+        "given": "Florian",
+        "family": "Zettelmeyer"
+      },
+      {
+        "given": "Neha",
+        "family": "Bhargava"
+      },
+      {
+        "given": "Dan",
+        "family": "Chapsky"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Marketing Science",
+    "volume": "38",
+    "issue": "2",
+    "page": "193–225",
+    "DOI": "10.1287/mksc.2018.1135",
+    "URL": "https://doi.org/10.1287/mksc.2018.1135"
+  },
+  {
+    "id": "guo2017",
+    "type": "paper-conference",
+    "title": "On Calibration of Modern Neural Networks",
+    "author": [
+      {
+        "given": "Chuan",
+        "family": "Guo"
+      },
+      {
+        "given": "Geoff",
+        "family": "Pleiss"
+      },
+      {
+        "given": "Yu",
+        "family": "Sun"
+      },
+      {
+        "given": "Kilian Q.",
+        "family": "Weinberger"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 34th International Conference on Machine Learning",
+    "publisher": "PMLR",
+    "volume": "70",
+    "page": "1321–1330",
+    "URL": "https://proceedings.mlr.press/v70/guo17a.html"
+  },
+  {
+    "id": "hallsworth2015",
+    "type": "article-journal",
+    "title": "Stating Appointment Costs in SMS Reminders Reduces Missed Hospital Appointments: Findings from Two Randomised Controlled Trials",
+    "author": [
+      {
+        "given": "Michael",
+        "family": "Hallsworth"
+      },
+      {
+        "given": "Dan",
+        "family": "Berry"
+      },
+      {
+        "given": "Michael",
+        "family": "Sanders"
+      },
+      {
+        "given": "Anna",
+        "family": "Sallis"
+      },
+      {
+        "given": "Dominic",
+        "family": "King"
+      },
+      {
+        "given": "Ivo",
+        "family": "Vlaev"
+      },
+      {
+        "given": "Ara",
+        "family": "Darzi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "PLOS ONE 10(9), e0137306",
+    "URL": "https://doi.org/10.1371/journal.pone.0137306"
+  },
+  {
+    "id": "hayek1945",
+    "type": "article-journal",
+    "title": "The Use of Knowledge in Society",
+    "author": [
+      {
+        "given": "F. A.",
+        "family": "Hayek"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1945
+        ]
+      ]
+    },
+    "container-title": "American Economic Review",
+    "volume": "35",
+    "issue": "4",
+    "page": "519-530",
+    "URL": "https://www.aeaweb.org/aer/top20/35.4.519-530.pdf"
+  },
+  {
+    "id": "hebborn2026guide",
+    "type": "book",
+    "title": "How to Become a Data-Driven Organization: A Practical Step-by-Step Guide",
+    "author": [
+      {
+        "given": "Mariana",
+        "family": "Hebborn"
+      },
+      {
+        "given": "Heiko",
+        "family": "Beier"
+      },
+      {
+        "given": "Jan-Hendrik",
+        "family": "Weinert"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "Author's reading copy",
+    "URL": "https://janweinert.com/#books"
+  },
+  {
+    "id": "hernanrobins2020",
+    "type": "book",
+    "title": "Causal Inference: What If",
+    "author": [
+      {
+        "given": "Miguel A.",
+        "family": "Hernán"
+      },
+      {
+        "given": "James M.",
+        "family": "Robins"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "publisher": "Chapman & Hall/CRC",
+    "URL": "https://miguelhernan.org/whatifbook"
+  },
+  {
+    "id": "hirshleifer1971",
+    "type": "article-journal",
+    "title": "The Private and Social Value of Information and the Reward to Inventive Activity",
+    "author": [
+      {
+        "given": "Jack",
+        "family": "Hirshleifer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1971
+        ]
+      ]
+    },
+    "container-title": "American Economic Review 61(4), 561–574",
+    "URL": "https://people.duke.edu/~qc2/BA532/1971%20AER%20Hirshleifer.pdf"
+  },
+  {
+    "id": "hl7fhirr5",
+    "type": "report",
+    "title": "FHIR Release 5, Section 6.3: Resource Provenance",
+    "author": [
+      {
+        "literal": "Health Level Seven International"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          3,
+          26
+        ]
+      ]
+    },
+    "version": "5.0.0",
+    "URL": "https://hl7.org/fhir/R5/provenance.html"
+  },
+  {
+    "id": "holmstrommilgrom1991",
+    "type": "article-journal",
+    "title": "Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design",
+    "author": [
+      {
+        "given": "Bengt",
+        "family": "Holmström"
+      },
+      {
+        "given": "Paul",
+        "family": "Milgrom"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "container-title": "Journal of Law, Economics, & Organization 7, 24–52",
+    "URL": "https://web.stanford.edu/~milgrom/publishedarticles/Multitask%20Principal%20Agent.pdf"
+  },
+  {
+    "id": "howard1966",
+    "type": "article-journal",
+    "title": "Information Value Theory",
+    "author": [
+      {
+        "given": "Ronald A.",
+        "family": "Howard"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1966
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Systems Science and Cybernetics 2(1), 22–26",
+    "URL": "https://ieeexplore.ieee.org/document/4082064"
+  },
+  {
+    "id": "huyen2025",
+    "type": "book",
+    "title": "AI Engineering: Building Applications with Foundation Models",
+    "author": [
+      {
+        "given": "Chip",
+        "family": "Huyen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          12
+        ]
+      ]
+    },
+    "publisher": "O’Reilly Media",
+    "URL": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/"
+  },
+  {
+    "id": "hyndman2021",
+    "type": "book",
+    "title": "Forecasting: Principles and Practice",
+    "author": [
+      {
+        "given": "Rob J.",
+        "family": "Hyndman"
+      },
+      {
+        "given": "George",
+        "family": "Athanasopoulos"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "publisher": "OTexts",
+    "edition": "3",
+    "URL": "https://otexts.com/fpp3/"
+  },
+  {
+    "id": "iceberg",
+    "type": "webpage",
+    "title": "Apache Iceberg Table Specification",
+    "author": [
+      {
+        "literal": "Apache Iceberg"
+      }
+    ],
+    "publisher": "Apache Software Foundation",
+    "URL": "https://iceberg.apache.org/spec/"
+  },
+  {
+    "id": "iia2024",
+    "type": "report",
+    "title": "The IIA's Three Lines Model: An Update of the Three Lines of Defense",
+    "author": [
+      {
+        "literal": "Institute of Internal Auditors"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "publisher": "Position paper, 2024 update",
+    "URL": "https://www.theiia.org/en/content/position-papers/2020/the-iias-three-lines-model-an-update-of-the-three-lines-of-defense/"
+  },
+  {
+    "id": "ipcc2022",
+    "type": "book",
+    "title": "Climate Change 2022: Impacts, Adaptation and Vulnerability",
+    "author": [
+      {
+        "literal": "Intergovernmental Panel on Climate Change"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "title-short": "IPCC Working Group II Sixth Assessment Report",
+    "publisher": "Cambridge University Press",
+    "DOI": "10.1017/9781009325844",
+    "URL": "https://www.ipcc.ch/report/ar6/wg2/"
+  },
+  {
+    "id": "james2023",
+    "type": "book",
+    "title": "An Introduction to Statistical Learning: With Applications in Python",
+    "author": [
+      {
+        "given": "Gareth",
+        "family": "James"
+      },
+      {
+        "given": "Daniela",
+        "family": "Witten"
+      },
+      {
+        "given": "Trevor",
+        "family": "Hastie"
+      },
+      {
+        "given": "Robert",
+        "family": "Tibshirani"
+      },
+      {
+        "given": "Jonathan",
+        "family": "Taylor"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "publisher": "Springer",
+    "DOI": "10.1007/978-3-031-38747-0",
+    "URL": "https://doi.org/10.1007/978-3-031-38747-0"
+  },
+  {
+    "id": "jensenmeckling1992",
+    "type": "chapter",
+    "title": "Specific and General Knowledge, and Organizational Structure",
+    "author": [
+      {
+        "given": "Michael C.",
+        "family": "Jensen"
+      },
+      {
+        "given": "William H.",
+        "family": "Meckling"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "container-title": "Contract Economics",
+    "URL": "https://doi.org/10.2139/ssrn.6658"
+  },
+  {
+    "id": "johari2017",
+    "type": "paper-conference",
+    "title": "Peeking at A/B Tests: Why It Matters, and What to Do About It",
+    "author": [
+      {
+        "given": "Ramesh",
+        "family": "Johari"
+      },
+      {
+        "given": "Pete",
+        "family": "Koomen"
+      },
+      {
+        "given": "Leonid",
+        "family": "Pekelis"
+      },
+      {
+        "given": "David",
+        "family": "Walsh"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+    "publisher": "ACM",
+    "page": "1517-1525",
+    "DOI": "10.1145/3097983.3097992",
+    "URL": "https://doi.org/10.1145/3097983.3097992"
+  },
+  {
+    "id": "jonescontracts2023",
+    "type": "book",
+    "title": "Driving Data Quality with Data Contracts",
+    "author": [
+      {
+        "given": "Andrew",
+        "family": "Jones"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "publisher": "Packt Publishing",
+    "URL": "https://www.oreilly.com/library/view/driving-data-quality/9781837635009/"
+  },
+  {
+    "id": "jonespitfalls2019",
+    "type": "book",
+    "title": "Avoiding Data Pitfalls: How to Steer Clear of Common Blunders When Working with Data and Presenting Analysis and Visualizations",
+    "author": [
+      {
+        "given": "Ben",
+        "family": "Jones"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "publisher": "Wiley",
+    "DOI": "10.1002/9781119278207",
+    "URL": "https://doi.org/10.1002/9781119278207"
+  },
+  {
+    "id": "jonestonetti2020",
+    "type": "article-journal",
+    "title": "Nonrivalry and the Economics of Data",
+    "author": [
+      {
+        "given": "Charles I.",
+        "family": "Jones"
+      },
+      {
+        "given": "Christopher",
+        "family": "Tonetti"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "American Economic Review 110(9), 2819–2858",
+    "URL": "https://doi.org/10.1257/aer.20191330"
+  },
+  {
+    "id": "khononov2021",
+    "type": "book",
+    "title": "Learning Domain-Driven Design: Aligning Software Architecture and Business Strategy",
+    "author": [
+      {
+        "given": "Vlad",
+        "family": "Khononov"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "publisher": "O'Reilly Media",
+    "URL": "https://www.oreilly.com/library/view/learning-domain-driven-design/9781098100124/"
+  },
+  {
+    "id": "kimballross2013",
+    "type": "book",
+    "title": "The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling",
+    "author": [
+      {
+        "given": "Ralph",
+        "family": "Kimball"
+      },
+      {
+        "given": "Margy",
+        "family": "Ross"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "publisher": "3rd ed., Wiley",
+    "URL": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/books/data-warehouse-dw-toolkit/"
+  },
+  {
+    "id": "kitagawa1955",
+    "type": "article-journal",
+    "title": "Components of a Difference Between Two Rates",
+    "author": [
+      {
+        "given": "Evelyn M.",
+        "family": "Kitagawa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1955
+        ]
+      ]
+    },
+    "container-title": "Journal of the American Statistical Association",
+    "volume": "50",
+    "issue": "272",
+    "page": "1168-1194",
+    "DOI": "10.1080/01621459.1955.10501299",
+    "URL": "https://doi.org/10.1080/01621459.1955.10501299"
+  },
+  {
+    "id": "kleppmannriccomini2026",
+    "type": "book",
+    "title": "Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
+    "author": [
+      {
+        "given": "Martin",
+        "family": "Kleppmann"
+      },
+      {
+        "given": "Chris",
+        "family": "Riccomini"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "O'Reilly Media",
+    "edition": "2",
+    "URL": "https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/"
+  },
+  {
+    "id": "kohavi2020",
+    "type": "book",
+    "title": "Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing",
+    "author": [
+      {
+        "given": "Ron",
+        "family": "Kohavi"
+      },
+      {
+        "given": "Diane",
+        "family": "Tang"
+      },
+      {
+        "given": "Ya",
+        "family": "Xu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "publisher": "Cambridge University Press",
+    "DOI": "10.1017/9781108653985",
+    "URL": "https://doi.org/10.1017/9781108653985"
+  },
+  {
+    "id": "lakkaraju2017",
+    "type": "paper-conference",
+    "title": "The Selective Labels Problem: Evaluating Algorithmic Predictions in the Presence of Unobservables",
+    "author": [
+      {
+        "given": "Himabindu",
+        "family": "Lakkaraju"
+      },
+      {
+        "given": "Jon",
+        "family": "Kleinberg"
+      },
+      {
+        "given": "Jure",
+        "family": "Leskovec"
+      },
+      {
+        "given": "Jens",
+        "family": "Ludwig"
+      },
+      {
+        "given": "Sendhil",
+        "family": "Mullainathan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Proceedings of ACM KDD",
+    "URL": "https://doi.org/10.1145/3097983.3098066"
+  },
+  {
+    "id": "langgraphdurable",
+    "type": "webpage",
+    "title": "LangGraph Documentation: Durable Execution and Persistence",
+    "author": [
+      {
+        "literal": "LangChain"
+      }
+    ],
+    "URL": "https://docs.langchain.com/oss/python/langgraph/durable-execution"
+  },
+  {
+    "id": "lazear2000",
+    "type": "article-journal",
+    "title": "Performance Pay and Productivity",
+    "author": [
+      {
+        "given": "Edward P.",
+        "family": "Lazear"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "container-title": "American Economic Review",
+    "volume": "90",
+    "issue": "5",
+    "page": "1346-1361",
+    "DOI": "10.1257/aer.90.5.1346",
+    "URL": "https://doi.org/10.1257/aer.90.5.1346"
+  },
+  {
+    "id": "lee2010",
+    "type": "article-journal",
+    "title": "Regression Discontinuity Designs in Economics",
+    "author": [
+      {
+        "given": "David S.",
+        "family": "Lee"
+      },
+      {
+        "given": "Thomas",
+        "family": "Lemieux"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "container-title": "Journal of Economic Literature",
+    "volume": "48",
+    "issue": "2",
+    "page": "281-355",
+    "DOI": "10.1257/jel.48.2.281",
+    "URL": "https://doi.org/10.1257/jel.48.2.281"
+  },
+  {
+    "id": "lewis2020",
+    "type": "paper-conference",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "author": [
+      {
+        "given": "Patrick",
+        "family": "Lewis"
+      },
+      {
+        "given": "Ethan",
+        "family": "Perez"
+      },
+      {
+        "given": "Aleksandra",
+        "family": "Piktus"
+      },
+      {
+        "given": "Fabio",
+        "family": "Petroni"
+      },
+      {
+        "given": "Vladimir",
+        "family": "Karpukhin"
+      },
+      {
+        "given": "Naman",
+        "family": "Goyal"
+      },
+      {
+        "given": "Heinrich",
+        "family": "Küttler"
+      },
+      {
+        "given": "Mike",
+        "family": "Lewis"
+      },
+      {
+        "given": "Wen-tau",
+        "family": "Yih"
+      },
+      {
+        "given": "Tim",
+        "family": "Rocktäschel"
+      },
+      {
+        "given": "Sebastian",
+        "family": "Riedel"
+      },
+      {
+        "given": "Douwe",
+        "family": "Kiela"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Advances in Neural Information Processing Systems 33",
+    "page": "9459–9474",
+    "URL": "https://papers.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html"
+  },
+  {
+    "id": "liang2022",
+    "type": "article-journal",
+    "title": "Holistic Evaluation of Language Models",
+    "author": [
+      {
+        "given": "Percy",
+        "family": "Liang"
+      },
+      {
+        "given": "Rishi",
+        "family": "Bommasani"
+      },
+      {
+        "given": "Tony",
+        "family": "Lee"
+      },
+      {
+        "given": "Dimitris",
+        "family": "Tsipras"
+      },
+      {
+        "given": "Dilara",
+        "family": "Soylu"
+      },
+      {
+        "given": "Michihiro",
+        "family": "Yasunaga"
+      },
+      {
+        "given": "Yian",
+        "family": "Zhang"
+      },
+      {
+        "given": "Deepak",
+        "family": "Narayanan"
+      },
+      {
+        "given": "Yuhuai",
+        "family": "Wu"
+      },
+      {
+        "given": "Ananya",
+        "family": "Kumar"
+      },
+      {
+        "given": "Benjamin",
+        "family": "Newman"
+      },
+      {
+        "given": "Binhang",
+        "family": "Yuan"
+      },
+      {
+        "given": "Bobby",
+        "family": "Yan"
+      },
+      {
+        "given": "Ce",
+        "family": "Zhang"
+      },
+      {
+        "given": "Christian Alexander",
+        "family": "Cosgrove"
+      },
+      {
+        "given": "Christopher D.",
+        "family": "Manning"
+      },
+      {
+        "given": "Christopher",
+        "family": "Ré"
+      },
+      {
+        "given": "Diana",
+        "family": "Acosta-Navas"
+      },
+      {
+        "given": "Drew Arad",
+        "family": "Hudson"
+      },
+      {
+        "given": "Eric",
+        "family": "Zelikman"
+      },
+      {
+        "given": "Esin",
+        "family": "Durmus"
+      },
+      {
+        "given": "Faisal",
+        "family": "Ladhak"
+      },
+      {
+        "given": "Frieda",
+        "family": "Rong"
+      },
+      {
+        "given": "Hongyu",
+        "family": "Ren"
+      },
+      {
+        "given": "Huaxiu",
+        "family": "Yao"
+      },
+      {
+        "given": "Jue",
+        "family": "Wang"
+      },
+      {
+        "given": "Keshav",
+        "family": "Santhanam"
+      },
+      {
+        "given": "Laurel",
+        "family": "Orr"
+      },
+      {
+        "given": "Lucia",
+        "family": "Zheng"
+      },
+      {
+        "given": "Mert",
+        "family": "Yuksekgonul"
+      },
+      {
+        "given": "Mirac",
+        "family": "Suzgun"
+      },
+      {
+        "given": "Nathan",
+        "family": "Kim"
+      },
+      {
+        "given": "Neel",
+        "family": "Guha"
+      },
+      {
+        "given": "Niladri S.",
+        "family": "Chatterji"
+      },
+      {
+        "given": "Omar",
+        "family": "Khattab"
+      },
+      {
+        "given": "Peter",
+        "family": "Henderson"
+      },
+      {
+        "given": "Qian",
+        "family": "Huang"
+      },
+      {
+        "given": "Ryan Andrew",
+        "family": "Chi"
+      },
+      {
+        "given": "Sang Michael",
+        "family": "Xie"
+      },
+      {
+        "given": "Shibani",
+        "family": "Santurkar"
+      },
+      {
+        "given": "Surya",
+        "family": "Ganguli"
+      },
+      {
+        "given": "Tatsunori",
+        "family": "Hashimoto"
+      },
+      {
+        "given": "Thomas",
+        "family": "Icard"
+      },
+      {
+        "given": "Tianyi",
+        "family": "Zhang"
+      },
+      {
+        "given": "Vishrav",
+        "family": "Chaudhary"
+      },
+      {
+        "given": "William",
+        "family": "Wang"
+      },
+      {
+        "given": "Xuechen",
+        "family": "Li"
+      },
+      {
+        "given": "Yifan",
+        "family": "Mai"
+      },
+      {
+        "given": "Yuhui",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yuta",
+        "family": "Koreeda"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Transactions on Machine Learning Research",
+    "URL": "https://openreview.net/forum?id=iO4LZibEqW"
+  },
+  {
+    "id": "linstedt2015",
+    "type": "book",
+    "title": "Building a Scalable Data Warehouse with Data Vault 2.0",
+    "author": [
+      {
+        "given": "Daniel",
+        "family": "Linstedt"
+      },
+      {
+        "given": "Michael",
+        "family": "Olschimke"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "publisher": "Morgan Kaufmann",
+    "URL": "https://www.educate.elsevier.com/book/details/9780128025109"
+  },
+  {
+    "id": "little1961",
+    "type": "article-journal",
+    "title": "A Proof for the Queuing Formula: L = λW",
+    "author": [
+      {
+        "given": "John D. C.",
+        "family": "Little"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1961
+        ]
+      ]
+    },
+    "container-title": "Operations Research",
+    "volume": "9",
+    "issue": "3",
+    "page": "383-387",
+    "DOI": "10.1287/opre.9.3.383",
+    "URL": "https://doi.org/10.1287/opre.9.3.383"
+  },
+  {
+    "id": "liu2024",
+    "type": "article-journal",
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "author": [
+      {
+        "given": "Nelson F.",
+        "family": "Liu"
+      },
+      {
+        "given": "Kevin",
+        "family": "Lin"
+      },
+      {
+        "given": "John",
+        "family": "Hewitt"
+      },
+      {
+        "given": "Ashwin",
+        "family": "Paranjape"
+      },
+      {
+        "given": "Michele",
+        "family": "Bevilacqua"
+      },
+      {
+        "given": "Fabio",
+        "family": "Petroni"
+      },
+      {
+        "given": "Percy",
+        "family": "Liang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Transactions of the Association for Computational Linguistics",
+    "volume": "12",
+    "page": "157–173",
+    "DOI": "10.1162/tacl_a_00638",
+    "URL": "https://aclanthology.org/2024.tacl-1.9/"
+  },
+  {
+    "id": "mcmahan2017",
+    "type": "paper-conference",
+    "title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
+    "author": [
+      {
+        "given": "H. Brendan",
+        "family": "McMahan"
+      },
+      {
+        "given": "Eider",
+        "family": "Moore"
+      },
+      {
+        "given": "Daniel",
+        "family": "Ramage"
+      },
+      {
+        "given": "Seth",
+        "family": "Hampson"
+      },
+      {
+        "given": "Blaise",
+        "family": "Agüera y Arcas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 20th International Conference on Artificial Intelligence and Statistics",
+    "publisher": "PMLR",
+    "volume": "54",
+    "page": "1273–1282",
+    "URL": "https://proceedings.mlr.press/v54/mcmahan17a.html"
+  },
+  {
+    "id": "mcp2025",
+    "type": "webpage",
+    "title": "Model Context Protocol Specification, Revision 2025-11-25",
+    "author": [
+      {
+        "literal": "Model Context Protocol"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://modelcontextprotocol.io/specification/2025-11-25"
+  },
+  {
+    "id": "mtbench2023",
+    "type": "paper-conference",
+    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "author": [
+      {
+        "given": "Lianmin",
+        "family": "Zheng"
+      },
+      {
+        "given": "Wei-Lin",
+        "family": "Chiang"
+      },
+      {
+        "given": "Ying",
+        "family": "Sheng"
+      },
+      {
+        "given": "Siyuan",
+        "family": "Zhuang"
+      },
+      {
+        "given": "Zhanghao",
+        "family": "Wu"
+      },
+      {
+        "given": "Yonghao",
+        "family": "Zhuang"
+      },
+      {
+        "given": "Zi",
+        "family": "Lin"
+      },
+      {
+        "given": "Zhuohan",
+        "family": "Li"
+      },
+      {
+        "given": "Dacheng",
+        "family": "Li"
+      },
+      {
+        "given": "Eric P.",
+        "family": "Xing"
+      },
+      {
+        "given": "Hao",
+        "family": "Zhang"
+      },
+      {
+        "given": "Joseph E.",
+        "family": "Gonzalez"
+      },
+      {
+        "given": "Ion",
+        "family": "Stoica"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Advances in Neural Information Processing Systems 36",
+    "DOI": "10.52202/075280-2020",
+    "URL": "https://papers.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html"
+  },
+  {
+    "id": "nistagentid2026",
+    "type": "report",
+    "title": "Accelerating the Adoption of Software and Artificial Intelligence Agent Identity and Authorization",
+    "author": [
+      {
+        "literal": "National Cybersecurity Center of Excellence"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          5
+        ]
+      ]
+    },
+    "publisher": "National Institute of Standards and Technology",
+    "genre": "Concept paper",
+    "URL": "https://csrc.nist.gov/pubs/other/2026/02/05/accelerating-the-adoption-of-software-and-ai-agent/ipd"
+  },
+  {
+    "id": "nistai2023",
+    "type": "report",
+    "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+    "author": [
+      {
+        "given": "Elham",
+        "family": "Tabassi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "publisher": "NIST AI 100-1",
+    "URL": "https://doi.org/10.6028/NIST.AI.100-1"
+  },
+  {
+    "id": "nistcontingency2010",
+    "type": "report",
+    "title": "Contingency Planning Guide for Federal Information Systems",
+    "author": [
+      {
+        "literal": "National Institute of Standards and Technology"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "publisher": "NIST SP 800-34 Rev. 1",
+    "URL": "https://doi.org/10.6028/NIST.SP.800-34r1"
+  },
+  {
+    "id": "nistdp2025",
+    "type": "report",
+    "title": "Guidelines for Evaluating Differential Privacy Guarantees",
+    "author": [
+      {
+        "given": "Joseph",
+        "family": "Near"
+      },
+      {
+        "given": "David",
+        "family": "Darais"
+      },
+      {
+        "given": "Naomi",
+        "family": "Lefkovitz"
+      },
+      {
+        "given": "Gary",
+        "family": "Howarth"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          3
+        ]
+      ]
+    },
+    "publisher": "National Institute of Standards and Technology",
+    "number": "NIST SP 800-226",
+    "DOI": "10.6028/NIST.SP.800-226",
+    "URL": "https://doi.org/10.6028/NIST.SP.800-226"
+  },
+  {
+    "id": "nistgenai2024",
+    "type": "report",
+    "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+    "author": [
+      {
+        "literal": "National Institute of Standards and Technology"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "publisher": "NIST AI 600-1",
+    "URL": "https://doi.org/10.6028/NIST.AI.600-1"
+  },
+  {
+    "id": "nistincident2025",
+    "type": "report",
+    "title": "Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile",
+    "author": [
+      {
+        "given": "Alexander",
+        "family": "Nelson"
+      },
+      {
+        "given": "Sanjay",
+        "family": "Rekhi"
+      },
+      {
+        "given": "Murugiah",
+        "family": "Souppaya"
+      },
+      {
+        "given": "Karen",
+        "family": "Scarfone"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4
+        ]
+      ]
+    },
+    "publisher": "National Institute of Standards and Technology",
+    "number": "NIST SP 800-61 Rev. 3",
+    "DOI": "10.6028/NIST.SP.800-61r3",
+    "URL": "https://doi.org/10.6028/NIST.SP.800-61r3"
+  },
+  {
+    "id": "nistzerotrust2020",
+    "type": "report",
+    "title": "Zero Trust Architecture",
+    "author": [
+      {
+        "given": "Scott",
+        "family": "Rose"
+      },
+      {
+        "given": "Oliver",
+        "family": "Borchert"
+      },
+      {
+        "given": "Stu",
+        "family": "Mitchell"
+      },
+      {
+        "given": "Sean",
+        "family": "Connelly"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "publisher": "National Institute of Standards and Technology",
+    "number": "NIST SP 800-207",
+    "DOI": "10.6028/NIST.SP.800-207",
+    "URL": "https://doi.org/10.6028/NIST.SP.800-207"
+  },
+  {
+    "id": "noyzhang2023",
+    "type": "article-journal",
+    "title": "Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence",
+    "author": [
+      {
+        "given": "Shakked",
+        "family": "Noy"
+      },
+      {
+        "given": "Whitney",
+        "family": "Zhang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          7
+        ]
+      ]
+    },
+    "container-title": "Science",
+    "volume": "381",
+    "issue": "6654",
+    "page": "187–192",
+    "DOI": "10.1126/science.adh2586",
+    "URL": "https://doi.org/10.1126/science.adh2586"
+  },
+  {
+    "id": "obermeyer2019",
+    "type": "article-journal",
+    "title": "Dissecting Racial Bias in an Algorithm Used to Manage the Health of Populations",
+    "author": [
+      {
+        "given": "Ziad",
+        "family": "Obermeyer"
+      },
+      {
+        "given": "Brian",
+        "family": "Powers"
+      },
+      {
+        "given": "Christine",
+        "family": "Vogeli"
+      },
+      {
+        "given": "Sendhil",
+        "family": "Mullainathan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Science 366(6464), 447–453",
+    "URL": "https://doi.org/10.1126/science.aax2342"
+  },
+  {
+    "id": "odf2026",
+    "type": "report",
+    "title": "OpenDataFabric: Observation History and Governed SQL Products",
+    "author": [
+      {
+        "literal": "OpenDataFabric Project"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "Local proof-of-concept documentation, b529c90"
+  },
+  {
+    "id": "ogcstac",
+    "type": "report",
+    "title": "SpatioTemporal Asset Catalog (STAC) Community Standard",
+    "author": [
+      {
+        "literal": "Open Geospatial Consortium"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          14
+        ]
+      ]
+    },
+    "number": "OGC 25-004",
+    "version": "1.1",
+    "URL": "https://docs.ogc.org/cs/25-004/25-004.html"
+  },
+  {
+    "id": "olesen2023",
+    "type": "book",
+    "title": "The Enterprise Data Catalog: Improve Data Discovery, Ensure Data Governance, and Enable Innovation",
+    "author": [
+      {
+        "given": "Ole",
+        "family": "Olesen-Bagneux"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "publisher": "O'Reilly Media",
+    "URL": "https://www.oreilly.com/library/view/the-enterprise-data/9781492098706/"
+  },
+  {
+    "id": "opentelemetry",
+    "type": "webpage",
+    "title": "What Is OpenTelemetry?",
+    "author": [
+      {
+        "literal": "OpenTelemetry"
+      }
+    ],
+    "publisher": "Cloud Native Computing Foundation",
+    "URL": "https://opentelemetry.io/docs/what-is-opentelemetry/"
+  },
+  {
+    "id": "ostrom1990",
+    "type": "book",
+    "title": "Governing the Commons: The Evolution of Institutions for Collective Action",
+    "author": [
+      {
+        "given": "Elinor",
+        "family": "Ostrom"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "publisher": "Cambridge University Press",
+    "DOI": "10.1017/CBO9780511807763",
+    "URL": "https://doi.org/10.1017/CBO9780511807763"
+  },
+  {
+    "id": "pearl2009",
+    "type": "book",
+    "title": "Causality: Models, Reasoning, and Inference",
+    "author": [
+      {
+        "given": "Judea",
+        "family": "Pearl"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "publisher": "Cambridge University Press",
+    "edition": "2",
+    "DOI": "10.1017/CBO9780511803161",
+    "URL": "https://doi.org/10.1017/CBO9780511803161"
+  },
+  {
+    "id": "perdomo2020",
+    "type": "paper-conference",
+    "title": "Performative Prediction",
+    "author": [
+      {
+        "given": "Juan",
+        "family": "Perdomo"
+      },
+      {
+        "given": "Tijana",
+        "family": "Zrnic"
+      },
+      {
+        "given": "Celestine",
+        "family": "Mendler-Dünner"
+      },
+      {
+        "given": "Moritz",
+        "family": "Hardt"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 37th International Conference on Machine Learning",
+    "publisher": "PMLR",
+    "volume": "119",
+    "page": "7599–7609",
+    "URL": "https://proceedings.mlr.press/v119/perdomo20a.html"
+  },
+  {
+    "id": "perrinbroda2024",
+    "type": "book",
+    "title": "Implementing Data Mesh: Design, Build, and Implement Data Contracts, Data Products, and Data Mesh",
+    "author": [
+      {
+        "given": "Jean-Georges",
+        "family": "Perrin"
+      },
+      {
+        "given": "Eric",
+        "family": "Broda"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "publisher": "O'Reilly Media",
+    "URL": "https://www.oreilly.com/library/view/implementing-data-mesh/9781098156213/"
+  },
+  {
+    "id": "queuecourse",
+    "type": "report",
+    "title": "Basic Queueing Theory",
+    "author": [
+      {
+        "literal": "Massachusetts Institute of Technology"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "publisher": "MIT OpenCourseWare",
+    "genre": "Course notes for 15.763/1.269/ESD.269",
+    "URL": "https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/22f4805864deb06eee85acc1601463ba_queueing_note.pdf"
+  },
+  {
+    "id": "raft2014",
+    "type": "paper-conference",
+    "title": "In Search of an Understandable Consensus Algorithm",
+    "author": [
+      {
+        "given": "Diego",
+        "family": "Ongaro"
+      },
+      {
+        "given": "John",
+        "family": "Ousterhout"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          6
+        ]
+      ]
+    },
+    "container-title": "2014 USENIX Annual Technical Conference",
+    "publisher": "USENIX Association",
+    "page": "305–319",
+    "URL": "https://www.usenix.org/conference/atc14/technical-sessions/presentation/ongaro"
+  },
+  {
+    "id": "reimers2019",
+    "type": "paper-conference",
+    "title": "Sentence-BERT: Sentence Embeddings Using Siamese BERT-Networks",
+    "author": [
+      {
+        "given": "Nils",
+        "family": "Reimers"
+      },
+      {
+        "given": "Iryna",
+        "family": "Gurevych"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing",
+    "publisher": "Association for Computational Linguistics",
+    "page": "3982–3992",
+    "DOI": "10.18653/v1/D19-1410",
+    "URL": "https://aclanthology.org/D19-1410/"
+  },
+  {
+    "id": "reishousley2022",
+    "type": "book",
+    "title": "Fundamentals of Data Engineering: Plan and Build Robust Data Systems",
+    "author": [
+      {
+        "given": "Joe",
+        "family": "Reis"
+      },
+      {
+        "given": "Matt",
+        "family": "Housley"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "publisher": "O'Reilly Media",
+    "URL": "https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/"
+  },
+  {
+    "id": "ribeiro2020",
+    "type": "paper-conference",
+    "title": "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList",
+    "author": [
+      {
+        "given": "Marco Tulio",
+        "family": "Ribeiro"
+      },
+      {
+        "given": "Tongshuang",
+        "family": "Wu"
+      },
+      {
+        "given": "Carlos",
+        "family": "Guestrin"
+      },
+      {
+        "given": "Sameer",
+        "family": "Singh"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+    "publisher": "Association for Computational Linguistics",
+    "page": "4902–4912",
+    "DOI": "10.18653/v1/2020.acl-main.442",
+    "URL": "https://aclanthology.org/2020.acl-main.442/"
+  },
+  {
+    "id": "robertson2009",
+    "type": "article-journal",
+    "title": "The Probabilistic Relevance Framework: BM25 and Beyond",
+    "author": [
+      {
+        "given": "Stephen",
+        "family": "Robertson"
+      },
+      {
+        "given": "Hugo",
+        "family": "Zaragoza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "Foundations and Trends in Information Retrieval",
+    "volume": "3",
+    "issue": "4",
+    "page": "333–389",
+    "DOI": "10.1561/1500000019",
+    "URL": "https://doi.org/10.1561/1500000019"
+  },
+  {
+    "id": "rubin1976",
+    "type": "article-journal",
+    "title": "Inference and Missing Data",
+    "author": [
+      {
+        "given": "Donald B.",
+        "family": "Rubin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1976
+        ]
+      ]
+    },
+    "container-title": "Biometrika 63(3), 581–592",
+    "URL": "https://doi.org/10.1093/biomet/63.3.581"
+  },
+  {
+    "id": "sci2024",
+    "type": "report",
+    "title": "Information Technology — Software Carbon Intensity (SCI) Specification",
+    "author": [
+      {
+        "literal": "ISO"
+      },
+      {
+        "literal": "IEC"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "publisher": "International Organization for Standardization",
+    "number": "ISO/IEC 21031:2024",
+    "URL": "https://www.iso.org/standard/86612.html"
+  },
+  {
+    "id": "sculley2015",
+    "type": "paper-conference",
+    "title": "Hidden Technical Debt in Machine Learning Systems",
+    "author": [
+      {
+        "given": "D.",
+        "family": "Sculley"
+      },
+      {
+        "given": "Gary",
+        "family": "Holt"
+      },
+      {
+        "given": "Daniel",
+        "family": "Golovin"
+      },
+      {
+        "given": "Eugene",
+        "family": "Davydov"
+      },
+      {
+        "given": "Todd",
+        "family": "Phillips"
+      },
+      {
+        "given": "Dietmar",
+        "family": "Ebner"
+      },
+      {
+        "given": "Vinay",
+        "family": "Chaudhary"
+      },
+      {
+        "given": "Michael",
+        "family": "Young"
+      },
+      {
+        "given": "Jean-François",
+        "family": "Crespo"
+      },
+      {
+        "given": "Dan",
+        "family": "Dennison"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "Advances in Neural Information Processing Systems 28",
+    "URL": "https://proceedings.neurips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html"
+  },
+  {
+    "id": "serra2024",
+    "type": "book",
+    "title": "Deciphering Data Architectures: Choosing Between a Modern Data Warehouse, Data Fabric, Data Lakehouse, and Data Mesh",
+    "author": [
+      {
+        "given": "James",
+        "family": "Serra"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "publisher": "O'Reilly Media",
+    "URL": "https://www.oreilly.com/library/view/deciphering-data-architectures/9781098150754/"
+  },
+  {
+    "id": "southekal2020",
+    "type": "book",
+    "title": "Data Quality: Empowering Businesses with Analytics and AI",
+    "author": [
+      {
+        "given": "Prashanth H.",
+        "family": "Southekal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "publisher": "Wiley",
+    "DOI": "10.1002/9781394320547",
+    "URL": "https://doi.org/10.1002/9781394320547"
+  },
+  {
+    "id": "sovereignos2026",
+    "type": "report",
+    "title": "Sovereign Agentic OS: Project and Component Documentation",
+    "author": [
+      {
+        "literal": "Data-Masterclass"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "Local checkout 33212be8 and project repository",
+    "URL": "https://github.com/Data-Masterclass/sovereign-agentic-os"
+  },
+  {
+    "id": "sre2016",
+    "type": "book",
+    "title": "Site Reliability Engineering: How Google Runs Production Systems",
+    "editor": [
+      {
+        "given": "Betsy",
+        "family": "Beyer"
+      },
+      {
+        "given": "Chris",
+        "family": "Jones"
+      },
+      {
+        "given": "Jennifer",
+        "family": "Petoff"
+      },
+      {
+        "given": "Niall Richard",
+        "family": "Murphy"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "publisher": "O'Reilly Media",
+    "URL": "https://sre.google/sre-book/table-of-contents/"
+  },
+  {
+    "id": "strengholt2023",
+    "type": "book",
+    "title": "Data Management at Scale: Modern Data Architecture with Data Mesh and Data Fabric",
+    "author": [
+      {
+        "given": "Piethein",
+        "family": "Strengholt"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "publisher": "O'Reilly Media",
+    "edition": "2",
+    "URL": "https://www.oreilly.com/library/view/data-management-at/9781098138851/"
+  },
+  {
+    "id": "teamtopologies2019",
+    "type": "book",
+    "title": "Team Topologies: Organizing Business and Technology Teams for Fast Flow",
+    "author": [
+      {
+        "given": "Matthew",
+        "family": "Skelton"
+      },
+      {
+        "given": "Manuel",
+        "family": "Pais"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "publisher": "IT Revolution",
+    "URL": "https://teamtopologies.com/news-blogs-newsletters/2019/09/17/team-topologies-book-published-paperback-ebook-audiobook"
+  },
+  {
+    "id": "tirole2006",
+    "type": "book",
+    "title": "The Theory of Corporate Finance",
+    "author": [
+      {
+        "given": "Jean",
+        "family": "Tirole"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "publisher": "Princeton University Press",
+    "URL": "https://press.princeton.edu/books/hardcover/9780691125565/the-theory-of-corporate-finance"
+  },
+  {
+    "id": "trewin2021",
+    "type": "book",
+    "title": "The DataOps Revolution: Delivering the Data-Driven Enterprise",
+    "author": [
+      {
+        "given": "Simon",
+        "family": "Trewin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "publisher": "CRC Press",
+    "URL": "https://www.routledge.com/The-DataOps-Revolution-Delivering-the-Data-Driven-Enterprise/Trewin/p/book/9781032062969"
+  },
+  {
+    "id": "trist1951",
+    "type": "article-journal",
+    "title": "Some Social and Psychological Consequences of the Longwall Method of Coal-Getting",
+    "author": [
+      {
+        "given": "E. L.",
+        "family": "Trist"
+      },
+      {
+        "given": "K. W.",
+        "family": "Bamforth"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1951
+        ]
+      ]
+    },
+    "container-title": "Human Relations",
+    "volume": "4",
+    "issue": "1",
+    "page": "3-38",
+    "DOI": "10.1177/001872675100400101",
+    "URL": "https://doi.org/10.1177/001872675100400101"
+  },
+  {
+    "id": "uttamchandani2020",
+    "type": "book",
+    "title": "The Self-Service Data Roadmap: Democratize Data and Reduce Time to Insight",
+    "author": [
+      {
+        "given": "Sandeep",
+        "family": "Uttamchandani"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "publisher": "O'Reilly Media",
+    "URL": "https://www.oreilly.com/library/view/the-self-service-data/9781492075240/"
+  },
+  {
+    "id": "vaccaro2024",
+    "type": "article-journal",
+    "title": "When Combinations of Humans and AI Are Useful: A Systematic Review and Meta-Analysis",
+    "author": [
+      {
+        "given": "Michelle",
+        "family": "Vaccaro"
+      },
+      {
+        "given": "Abdullah",
+        "family": "Almaatouq"
+      },
+      {
+        "given": "Thomas W.",
+        "family": "Malone"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Nature Human Behaviour",
+    "volume": "8",
+    "issue": "12",
+    "page": "2293-2303",
+    "DOI": "10.1038/s41562-024-02024-1",
+    "URL": "https://doi.org/10.1038/s41562-024-02024-1"
+  },
+  {
+    "id": "vaneijk2024",
+    "type": "paper-conference",
+    "title": "Architectural Design Decisions for Self-Serve Data Platforms in Data Meshes",
+    "author": [
+      {
+        "given": "Tom",
+        "family": "van Eijk"
+      },
+      {
+        "given": "Indika",
+        "family": "Kumara"
+      },
+      {
+        "given": "Dario",
+        "family": "Di Nucci"
+      },
+      {
+        "given": "Damian Andrew",
+        "family": "Tamburri"
+      },
+      {
+        "given": "Willem-Jan",
+        "family": "van den Heuvel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "IEEE International Conference on Software Architecture",
+    "URL": "https://arxiv.org/abs/2402.04681"
+  },
+  {
+    "id": "vaswani2017",
+    "type": "paper-conference",
+    "title": "Attention Is All You Need",
+    "author": [
+      {
+        "given": "Ashish",
+        "family": "Vaswani"
+      },
+      {
+        "given": "Noam",
+        "family": "Shazeer"
+      },
+      {
+        "given": "Niki",
+        "family": "Parmar"
+      },
+      {
+        "given": "Jakob",
+        "family": "Uszkoreit"
+      },
+      {
+        "given": "Llion",
+        "family": "Jones"
+      },
+      {
+        "given": "Aidan N.",
+        "family": "Gomez"
+      },
+      {
+        "given": "Łukasz",
+        "family": "Kaiser"
+      },
+      {
+        "given": "Illia",
+        "family": "Polosukhin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Advances in Neural Information Processing Systems 30",
+    "page": "5998–6008",
+    "URL": "https://papers.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html"
+  },
+  {
+    "id": "w3cdcat",
+    "type": "report",
+    "title": "Data Catalog Vocabulary (DCAT), Version 3",
+    "author": [
+      {
+        "literal": "World Wide Web Consortium"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "publisher": "W3C Recommendation",
+    "URL": "https://www.w3.org/TR/vocab-dcat-3/"
+  },
+  {
+    "id": "w3cprov",
+    "type": "report",
+    "title": "PROV-O: The PROV Ontology",
+    "author": [
+      {
+        "literal": "World Wide Web Consortium"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "publisher": "W3C Recommendation",
+    "URL": "https://www.w3.org/TR/prov-o/"
+  },
+  {
+    "id": "w3cshacl2017",
+    "type": "report",
+    "title": "Shapes Constraint Language (SHACL)",
+    "author": [
+      {
+        "literal": "World Wide Web Consortium"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "publisher": "W3C Recommendation",
+    "URL": "https://www.w3.org/TR/2017/REC-shacl-20170720/"
+  },
+  {
+    "id": "w3cskos",
+    "type": "report",
+    "title": "SKOS Simple Knowledge Organization System Reference",
+    "author": [
+      {
+        "literal": "World Wide Web Consortium"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "publisher": "W3C Recommendation",
+    "URL": "https://www.w3.org/TR/skos-reference/"
+  },
+  {
+    "id": "w3cwcag22",
+    "type": "report",
+    "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+    "author": [
+      {
+        "literal": "World Wide Web Consortium"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "publisher": "W3C Recommendation",
+    "URL": "https://www.w3.org/TR/2024/REC-WCAG22-20241212/"
+  },
+  {
+    "id": "wald1945",
+    "type": "article-journal",
+    "title": "Sequential Tests of Statistical Hypotheses",
+    "author": [
+      {
+        "given": "Abraham",
+        "family": "Wald"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1945
+        ]
+      ]
+    },
+    "container-title": "The Annals of Mathematical Statistics",
+    "volume": "16",
+    "issue": "2",
+    "page": "117-186",
+    "DOI": "10.1214/aoms/1177731118",
+    "URL": "https://doi.org/10.1214/aoms/1177731118"
+  },
+  {
+    "id": "wangstrong1996",
+    "type": "article-journal",
+    "title": "Beyond Accuracy: What Data Quality Means to Data Consumers",
+    "author": [
+      {
+        "given": "Richard Y.",
+        "family": "Wang"
+      },
+      {
+        "given": "Diane M.",
+        "family": "Strong"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "container-title": "Journal of Management Information Systems 12(4), 5–33",
+    "URL": "https://doi.org/10.1080/07421222.1996.11518099"
+  },
+  {
+    "id": "weinertinsurance2026",
+    "type": "book",
+    "title": "The Theory of Insurance: Risk Sharing, Contracts, and Credible Protection",
+    "author": [
+      {
+        "given": "Jan-Hendrik",
+        "family": "Weinert"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "Revised December 2026 edition",
+    "URL": "https://github.com/JanWein/the-theory-of-insurance"
+  },
+  {
+    "id": "workshop2026",
+    "type": "report",
+    "title": "Agentic Engineering Workshop: Participant Guide and Sessions 1–4",
+    "author": [
+      {
+        "literal": "Data-Masterclass"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "Published teaching repository",
+    "URL": "https://github.com/Data-Masterclass/Agentic-Engineering-Workshop"
+  }
+]
